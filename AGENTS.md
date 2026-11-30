@@ -18,4 +18,4 @@ scripts/lint.sh check      # or fix
 
 ## Publishing
 
-Creating a GitHub release runs `.github/workflows/publish.yml`, which publishes the package to npm with provenance. Bump `version` in `package.json` first. The package has no dependencies; keep it that way.
+Creating a GitHub release runs `.github/workflows/publish.yml`, which publishes the package to npm through trusted publishing (OIDC, no token), which also attaches provenance. Bump `version` in `package.json` first. The package has no dependencies; keep it that way.
